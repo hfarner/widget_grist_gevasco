@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = https://forge.apps.education.fr/hfarner/grist-custom-widgets-fr-gevasco.git
+	fetch = +refs/heads/*:refs/remotes/origin/*

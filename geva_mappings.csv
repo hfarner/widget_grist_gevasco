@@ -1,0 +1,57 @@
+Clé,Nom Colonne,Titre,Type,Optionnel,Champ PDF,Groupe
+NOM_ELEVE,nom_eleve,Nom de l'élève,Text,true,Nom-eleve,ÉLÈVE
+DATE_NAISSANCE_JOUR,date_naissance_jour,Date de naissance - Jour,Int,true,Date-naissance_Jour,ÉLÈVE
+DATE_NAISSANCE_MOIS,date_naissance_mois,Date de naissance - Mois,Int,true,Date-naissance_Mois,ÉLÈVE
+DATE_NAISSANCE_ANNEE,date_naissance_annee,Date de naissance - Année,Int,true,Date-naissance_Annee,ÉLÈVE
+NUMERO_DOSSIER_MDPH,numero_dossier_mdph,Numéro de dossier MDPH,Text,true,Numero-dossier-MDPH,ÉLÈVE
+PERSONNE1_NOM_LIGNE1,personne1_nom_ligne1,Personne 1 - Nom (ligne 1),Text,true,Personne1_Nom-ligne1,PERSONNE1
+PERSONNE1_NOM_LIGNE2,personne1_nom_ligne2,Personne 1 - Nom (ligne 2),Text,true,Personne1_Nom-ligne2,PERSONNE1
+PERSONNE1_ADRESSE,personne1_adresse,Personne 1 - Adresse,Text,true,Personne1_Numero-et-rue,PERSONNE1
+PERSONNE1_CODE_POSTAL,personne1_code_postal,Personne 1 - Code postal,Text,true,Personne1_Code-postal,PERSONNE1
+PERSONNE1_VILLE,personne1_ville,Personne 1 - Ville,Text,true,Personne1_Ville,PERSONNE1
+PERSONNE1_TELEPHONE,personne1_telephone,Personne 1 - Téléphone,Text,true,Personne1_Telephone,PERSONNE1
+PERSONNE1_COURRIEL,personne1_courriel,Personne 1 - Courriel,Text,true,Personne1_Courriel,PERSONNE1
+PERSONNE2_NOM_LIGNE1,personne2_nom_ligne1,Personne 2 - Nom (ligne 1),Text,true,Personne2_Nom-ligne1,PERSONNE2
+PERSONNE2_NOM_LIGNE2,personne2_nom_ligne2,Personne 2 - Nom (ligne 2),Text,true,Personne2_Nom-ligne2,PERSONNE2
+PERSONNE2_ADRESSE,personne2_adresse,Personne 2 - Adresse,Text,true,Personne2_Numero-et-rue,PERSONNE2
+PERSONNE2_CODE_POSTAL,personne2_code_postal,Personne 2 - Code postal,Text,true,Personne2_Code-postal,PERSONNE2
+PERSONNE2_VILLE,personne2_ville,Personne 2 - Ville,Text,true,Personne2_Ville,PERSONNE2
+PERSONNE2_TELEPHONE,personne2_telephone,Personne 2 - Téléphone,Text,true,Personne2_Telephone,PERSONNE2
+PERSONNE2_COURRIEL,personne2_courriel,Personne 2 - Courriel,Text,true,Personne2_Courriel,PERSONNE2
+PERSONNE3_NOM_LIGNE1,personne3_nom_ligne1,Personne 3 - Nom (ligne 1),Text,true,Personne3_Nom-ligne1,PERSONNE3
+PERSONNE3_NOM_LIGNE2,personne3_nom_ligne2,Personne 3 - Nom (ligne 2),Text,true,Personne3_Nom-ligne2,PERSONNE3
+PERSONNE3_ADRESSE,personne3_adresse,Personne 3 - Adresse,Text,true,Personne3_Numero-et-rue,PERSONNE3
+PERSONNE3_CODE_POSTAL,personne3_code_postal,Personne 3 - Code postal,Text,true,Personne3_Code-postal,PERSONNE3
+PERSONNE3_VILLE,personne3_ville,Personne 3 - Ville,Text,true,Personne3_Ville,PERSONNE3
+PERSONNE3_TELEPHONE,personne3_telephone,Personne 3 - Téléphone,Text,true,Personne3_Telephone,PERSONNE3
+PERSONNE3_COURRIEL,personne3_courriel,Personne 3 - Courriel,Text,true,Personne3_Courriel,PERSONNE3
+PARTICIPANT1,participant1,Participant 1,Text,true,Participant1,PARTICIPANTS
+PARTICIPANT2,participant2,Participant 2,Text,true,Participant2,PARTICIPANTS
+PARTICIPANT3,participant3,Participant 3,Text,true,Participant3,PARTICIPANTS
+PARTICIPANT4,participant4,Participant 4,Text,true,Participant4,PARTICIPANTS
+PARTICIPANT5,participant5,Participant 5,Text,true,Participant5,PARTICIPANTS
+PARTICIPANT6,participant6,Participant 6,Text,true,Participant6,PARTICIPANTS
+PARTICIPANT7,participant7,Participant 7,Text,true,Participant7,PARTICIPANTS
+PARTICIPANT8,participant8,Participant 8,Text,true,Participant8,PARTICIPANTS
+PARTICIPANT9,participant9,Participant 9,Text,true,Participant9,PARTICIPANTS
+PARTICIPANT10,participant10,Participant 10,Text,true,Participant10,PARTICIPANTS
+PARTICIPANT11,participant11,Participant 11,Text,true,Participant11,PARTICIPANTS
+PARTICIPANT12,participant12,Participant 12,Text,true,Participant12,PARTICIPANTS
+PARTICIPANT13,participant13,Participant 13,Text,true,Participant13,PARTICIPANTS
+PARTICIPANT14,participant14,Participant 14,Text,true,Participant14,PARTICIPANTS
+PARTICIPANT15,participant15,Participant 15,Text,true,Participant15,PARTICIPANTS
+FONCTION1,fonction1,Fonction 1,Text,true,Fonction1,FONCTIONS
+FONCTION2,fonction2,Fonction 2,Text,true,Fonction2,FONCTIONS
+FONCTION3,fonction3,Fonction 3,Text,true,Fonction3,FONCTIONS
+FONCTION4,fonction4,Fonction 4,Text,true,Fonction4,FONCTIONS
+FONCTION5,fonction5,Fonction 5,Text,true,Fonction5,FONCTIONS
+FONCTION6,fonction6,Fonction 6,Text,true,Fonction6,FONCTIONS
+FONCTION7,fonction7,Fonction 7,Text,true,Fonction7,FONCTIONS
+FONCTION8,fonction8,Fonction 8,Text,true,Fonction8,FONCTIONS
+FONCTION9,fonction9,Fonction 9,Text,true,Fonction9,FONCTIONS
+FONCTION10,fonction10,Fonction 10,Text,true,Fonction10,FONCTIONS
+FONCTION11,fonction11,Fonction 11,Text,true,Fonction11,FONCTIONS
+FONCTION12,fonction12,Fonction 12,Text,true,Fonction12,FONCTIONS
+FONCTION13,fonction13,Fonction 13,Text,true,Fonction13,FONCTIONS
+FONCTION14,fonction14,Fonction 14,Text,true,Fonction14,FONCTIONS
+FONCTION15,fonction15,Fonction 15,Text,true,Fonction15,FONCTIONS
